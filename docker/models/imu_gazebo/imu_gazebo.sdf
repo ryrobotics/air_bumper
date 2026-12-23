@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<sdf version="1.5">
+  <model name="imu_gazebo">
+    <link name="link">
+      <inertial>
+        <mass>0.001</mass>
+        <inertia><ixx>1e-6</ixx><ixy>0</ixy><ixz>0</ixz><iyy>1e-6</iyy><iyz>0</iyz><izz>1e-6</izz></inertia>
+      </inertial>
+    </link>
+  </model>
+</sdf>
